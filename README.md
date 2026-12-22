@@ -1,117 +1,62 @@
+
 # 🎮 ClipVexor Game Capture
 
-**PLAY. RECORD. REPLAY.**
+**Your game. Your moments. Your clips.**
 
-Free screen recording, instant replay and clipping software for Windows.
-
-ClipVexor Game Capture is a brand-new application designed for gamers, streamers, YouTubers, tutorial creators and anyone who needs reliable screen recording software.
-
-Built for everyone. Shaped by the community.
+ClipVexor is a free Windows gameplay recording, editing and sharing application, independently developed for gamers and content creators.
 
 ## 🚀 Features
 
-- Recording up to 1440p / 60 FPS
-- Hardware-accelerated recording
-- Instant replay with customisable hotkeys
-- Full desktop recording
-- Application-specific recording
-- Automatic detection of supported games
-- Native desktop audio capture
-- Microphone recording
-- Independent audio volume controls
-- Background recording
-- Integrated clip library
-- Built-in video player
-- Video trimming and editing timeline
-- Vertical video exports for TikTok and YouTube Shorts
-- CPU, GPU and RAM monitoring
-- Customisable recording settings
-- Local recording storage
+- Up to 4K 60 FPS recording on compatible hardware.
+- Automatic game detection.
+- Native Windows Graphics Capture.
+- Instant replay and highlight capture.
+- NVIDIA, AMD and Intel hardware encoding.
+- Desktop audio and microphone controls.
+- Built-in video editor.
+- Community clip sharing.
+- Discord integration and Rich Presence.
+- Customisable global hotkeys.
+- No recording watermarks.
+- No subscriptions required.
 
-## 🎥 Recording Quality
+## 🆕 What's New — V16.3.0 Preview
 
-| Preset | Resolution | Frame Rate |
-|---|---|---|
-| Performance | 720p | 30 FPS |
-| Balanced | 1080p | 30 FPS |
-| High Quality | 1080p | 60 FPS |
-| Ultra | 1440p | 60 FPS |
+- New Windows Graphics Capture engine.
+- Direct game-window recording.
+- Improved game capture compatibility.
+- Designed to resolve black-screen recordings.
+- No automatic fallback to desktop capture.
+- Improved capture diagnostics and recovery.
 
-Recording performance depends on your hardware.
+The new capture engine is undergoing Windows gameplay testing.
 
-## 💻 Recommended System Specifications
+## 📥 Download
 
-- Windows 10 or Windows 11 (64-bit)
-- Intel Core i5 or AMD Ryzen 5 processor
-- 8 GB RAM or higher
-- 16 GB RAM recommended
-- Dedicated GPU recommended for hardware acceleration
-- SSD storage recommended
+Visit our official website to download the latest public version:
 
-These are provisional recommendations while broader hardware compatibility testing continues.
+**https://clipvexor.freesrv.com/**
 
-## ⬇️ Download
+Also available through Microsoft Store, subject to release approval.
 
-Download the latest release directly from our official Discord community.
+## 🤝 Community Partnerships
 
-**[JOIN CLIPVEXOR DISCORD](https://discord.gg/vM2jAwH6Ga)**
+ClipVexor offers in-app advertising opportunities for gaming communities, server owners, hosting providers and independent developers.
 
-Head to **#free-game-capture** to get started.
+## 💻 System Requirements
 
-## 💜 Completely Free
+- Windows 10 or 11 (64-bit).
+- Compatible graphics hardware.
+- Sufficient storage for recordings.
 
-ClipVexor Game Capture has no watermarks, subscriptions or licence key requirements.
+Recording performance depends on hardware, drivers and selected quality.
 
-Record and save your content locally on your computer.
+## 💜 Join Our Community
 
-## 🎯 Who Is It For?
+Share your best gaming moments, suggest features, report bugs and help shape the future of ClipVexor.
 
-- Gamers capturing their best moments
-- Streamers saving highlights
-- YouTubers creating content
-- Educators recording tutorials
-- Developers demonstrating software
-- Anyone needing desktop recording
-
-## 🛠️ Active Development
-
-ClipVexor Game Capture is a new project under active development.
-
-Our goal is to create a powerful, accessible recording and clipping application that evolves around the needs of its users.
-
-Future development will focus on:
-
-- Advanced gameplay highlight detection
-- Improved recording performance
-- Advanced clip editing
-- Enhanced game integrations
-- Improved recording overlays
-- Expanded sharing capabilities
-- Additional community-requested features
-
-## 🤝 Join Our Community
-
-We welcome feature suggestions, bug reports, feedback and content shared by our users.
-
-Join our Discord to stay updated, access new releases and help shape the future of ClipVexor.
-
-**Discord:** https://discord.gg/vM2jAwH6Ga
-
-## ⭐ Support the Project
-
-If you enjoy using ClipVexor Game Capture:
-
-- Star this repository.
-- Share the software with your friends.
-- Join our Discord community.
-- Submit feedback and feature suggestions.
-
-Every bit of support helps the project grow.
+Discord: https://discord.gg/vM2jAwH6Ga
 
 ---
 
-**CLIPVEXOR GAME CAPTURE**
-
-**Built for everyone. Shaped by the community.**
-
-Copyright © 2026 ClipVexor. All rights reserved.
+**Built by an independent developer. Built for gamers.**
